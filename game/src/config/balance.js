@@ -1,0 +1,13 @@
+export const BALANCE = {
+    START_HP: 72,
+    START_ENERGY: 3,
+    HAND_SIZE: 5,
+    DRAW_PER_TURN: 5,
+    STARTER_DECK_SIZE: 10,
+    MAP_FLOORS: 8,
+    REST_HEAL: 24,
+    RELIC_FLOORS: [3, 6],
+    COMBAT_REWARD_CARDS: 3,
+    BOSS_FLOOR: 8,
+    MAX_HAND: 10,
+};
